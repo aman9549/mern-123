@@ -1,0 +1,39 @@
+/* h3{
+    color: green;
+} */
+
+/* h1{
+    color: blue;
+} */
+
+
+/* Types of Selectors 
+
+1.) element selector (tagname) ✅
+2.) class selector (.xyz)
+3.) id selector (#abc)
+4.) Universal (*)
+
+*/
+
+
+.xyz{
+    color: blue;
+} 
+
+
+#abc{
+    color: green;
+}
+
+h1{
+    color: red;
+}
+
+*{
+    color: magenta;
+}
+
+
+/* id  > class > element > universal */
+

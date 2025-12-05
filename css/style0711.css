@@ -1,0 +1,41 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+
+.container{
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.spinner{
+    height: 150px;
+    width: 150px;
+    border: 10px solid black;
+    animation: spin 3s ease-in-out 1s infinite alternate;
+    border-radius: 50%;
+    border-left-color: transparent;
+}
+
+@keyframes spin{
+
+    0%{
+        transform: rotate(0deg) scale(1);
+        background-color: black;
+
+    }
+    20%{
+        background-color: red;
+    }
+    60%{
+        background-color: green;
+    }
+    100%{
+        transform: rotate(360deg) scale(2);
+        background-color:maroon;
+    }
+
+}
+

@@ -1,0 +1,46 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+
+.heading{
+    background-color: red;
+    display: inline;
+}
+
+.text{
+    background: blue;
+    color: white;
+    display: block;
+}
+
+
+.container{
+    min-height: 400px;
+    width: 400px;
+    background: gray;
+    /* border: 10px groove black; */
+    border-width: 10px;
+    border-style: solid;
+    border-color: red;
+    border-left-color: green;
+}
+
+.container:hover .box{
+    background: black;
+    border: 10px solid red;
+    border-color: red;
+    width: 200px;
+}
+
+.container .box{
+    height: 100px;
+    width: 100px;
+    transition: 1s;
+    border: 1px solid black;
+}
+
+h1{
+    background-color: red;
+    padding: 50px;
+}

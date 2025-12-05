@@ -1,0 +1,34 @@
+* {
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.container {
+  height: 300px;
+  width: 300px;
+  background: gray;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.container:hover .box {
+  /* transform: translate(100px, 100px); */
+  /* transform: rotate(360deg); */
+  transform: rotate(360deg) scale(2) translate(100px);
+}
+
+
+.box {
+  height: 100px;
+  width: 100px;
+  background: black;
+  transition: 0.5s;
+}

@@ -1,0 +1,76 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+
+/*
+
+------- Positions -----
+
+Types of Positions
+
+1.) Relative ✅
+2.) Absolute ✅
+3.) Fixed
+4.) Sticky ✅
+5.) Static (By default)
+
+*/
+
+body{
+    height: 250vh;
+    display: flex;
+    /* justify-content: center; */
+    align-items: center;
+    flex-direction: column;
+}
+
+.container{
+    height: 1000px;
+    width: 400px;
+    background: gray;
+    position: relative;
+}
+
+.box{
+    height: 100px;
+    width: 100px;
+}
+
+.box:nth-child(1){
+    background: red;
+    /* position: relative; */
+    /* right: 100px; */
+    /* top: 100px; */
+    /* bottom: 100px; */
+    /* z-index: -1; */
+}
+.box:nth-child(2){
+    background: green;
+    /* position: absolute; */
+    right: 0px;
+    bottom: 0px;
+}
+.box:nth-child(3){
+    background:blue;
+    /* position: sticky; */
+    top: 100px;
+}
+.box:nth-child(4){
+    background: #25D366;
+    position: fixed;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: white;
+    width: 50px;
+    height: 50px;
+    border-radius: 50%;
+    right: 20px;
+    bottom: 20px;
+}
+
+.box:nth-child(4) i{
+    font-size: 30px;
+}
+

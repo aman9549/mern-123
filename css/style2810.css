@@ -1,0 +1,42 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+
+/* display grid */
+
+
+.container{
+    background-color: gray;
+    /* height: 400px;
+    width: 400px; */
+    height: 100vh;
+   display: grid;
+grid-template-columns: repeat(2, 1fr);
+}
+
+
+.box{
+/* height: 100px; */
+
+
+}
+
+
+.box:nth-child(1){
+    background: red;
+    /* flex: 1; */
+}
+.box:nth-child(2){
+    background: green;
+    /* flex: 1; */
+}
+.box:nth-child(3){
+    background:blue;
+}
+.box:nth-child(4){
+    background: yellow;
+}
+
+
+
